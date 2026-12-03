@@ -9,6 +9,7 @@ import MusicPlayer from "@/components/MusicPlayer";
 import InvitationCard from "@/components/InvitationCard";
 import LoveNote from "@/components/LoveNote";
 import { Phone } from "lucide-react";
+import DressCode from "@/components/DressCode";
 
 export default function WeddingPage() {
   const [isOpen, setIsOpen] = useState(false);
@@ -34,6 +35,7 @@ export default function WeddingPage() {
           >
             <InvitationCard />
             <Venue />
+            <DressCode />
             <Gallery />
             <LoveNote />
 

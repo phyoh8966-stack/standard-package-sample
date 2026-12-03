@@ -1,9 +1,29 @@
+"use client";
+
+import { useEffect, useState } from "react";
+
+function getFormattedFutureDate(daysToAdd = 100): string {
+  const target = new Date();
+  target.setDate(target.getDate() + daysToAdd);
+  const day = String(target.getDate()).padStart(2, "0");
+  const month = target
+    .toLocaleDateString("en-US", { month: "long" })
+    .toUpperCase();
+  const year = target.getFullYear();
+  return `${day}. ${month}. ${year}`;
+}
+
 export default function InvitationCard() {
+  const [weddingDate, setWeddingDate] = useState("13. MARCH. 2027");
+
+  useEffect(() => {
+    setWeddingDate(getFormattedFutureDate(100));
+  }, []);
+
   return (
     <section className="flex justify-center items-center py-12 px-4 bg-[#fdfbf7]">
       {/* Vintage Frame Card Box */}
       <div className="relative max-w-lg w-full bg-[#fcfaf6] border-[6px] border-double border-[#2c2c2c] p-6 sm:p-10 text-center text-neutral-800 shadow-2xl rounded-sm">
-        
         {/* Header Title */}
         <h2 className="text-2xl sm:text-3xl font-bold tracking-wide text-neutral-900 mb-2">
           မင်္ဂလာဧည့်ခံပွဲ ဖိတ်ကြားလွှာ
@@ -16,44 +36,39 @@ export default function InvitationCard() {
           <span className="h-[1px] w-12 bg-neutral-400"></span>
         </div>
 
-        {/* Groom & Parents Section */}
+        {/* Groom & Parents Section (Sample Names) */}
         <div className="text-sm sm:text-base leading-relaxed space-y-1 mb-5">
-          <p className="font-semibold text-neutral-900">(ဦးအောင်ချစ်) + (ဒေါ်ဖွား)၊</p>
-          <p className="font-semibold text-neutral-900">(ဦးဖိုးထွေး) + (ဒေါ်ထွေးခင်) တို့၏မြေး</p>
-          <p className="text-xs sm:text-sm text-neutral-600">ဟုမ္မလင်းခရိုင်၊ နမ့်တောမြို့နေ</p>
-          <p>(ဦးဝေလီ) + ဒေါ်မှဲ့တင် (အောင်ကျော်ဇင်(၂)စတိုး) တို့၏သား</p>
-          <p className="text-xs sm:text-sm text-neutral-600">
-            မစိမ်းလဲ့ဝါ (Nay Amara Hlaing Floral & surprise boxes service) ၏အစ်ကို
+          <p className="font-semibold text-neutral-900">
+            (ဦးဘစိန်) + (ဒေါ်မြခင်) တို့၏မြေး
           </p>
+          <p className="text-xs sm:text-sm text-neutral-600">
+            ရန်ကုန်မြို့နေ
+          </p>
+          <p>ဦးကျော်ဇော + ဒေါ်ခင်သီတာ တို့၏သား</p>
           <h3 className="text-2xl font-bold py-2 text-neutral-900 tracking-wider">
-            မောင်ဖြိုးသက်ထွန်း
+            မောင်မင်းခန့်သူ
           </h3>
+          <p className="text-xs sm:text-sm text-neutral-600 font-medium">
+            B.E. (Civil)
+          </p>
         </div>
 
         <p className="font-bold text-sm my-1 text-neutral-700">နှင့်</p>
 
-        {/* Bride & Parents Section */}
+        {/* Bride & Parents Section (Sample Names) */}
         <div className="text-sm sm:text-base leading-relaxed space-y-1 mb-5">
           <p className="font-semibold text-neutral-900">
-            (ဦးဝင်းဖေ) + (ဒေါ်သင်းသင်းလဲ့ (အ.လ.ပြ-ငြိမ်း)) တို့၏သမီး
+            (ဦးတင်မောင်) + (ဒေါ်အေးကြည်) တို့၏မြေး
           </p>
           <p className="text-xs sm:text-sm text-neutral-600">
-            ဦးအောင်ကျော်မိုး + ဒေါ်ဧကရီခိုင် (ဧကရာဇ်ကုမ္ပဏီ - Hena Export Shop) တို့၏ညီမ၊
+            ရန်ကုန်မြို့နေ
           </p>
-          <p className="text-xs sm:text-sm text-neutral-600">
-            ဦးစန်းရွှေ + ဒေါ်တင်တင်ဌေး၊ ("အားမာန်" အုတ်၊သဲ၊ကျောက် ရောင်းဝယ်ရေး)၊ ဦးအောင်မဉ္ဇူ၊
-          </p>
-          <p className="text-xs sm:text-sm text-neutral-600">
-            ဦးအောင်ကျော်လင်း (SRS Shipping Co., Ltd) + ဒေါ်ဇင်ဇင်မြင့် (လ.ဝ.က-ငြိမ်း) တို့၏တူမ
-          </p>
+          <p>ဦးသန်းထွန်း + ဒေါ်မေသူဇာ တို့၏သမီး</p>
           <h3 className="text-2xl font-bold py-2 text-neutral-900 tracking-wider">
-            မအိမ့်ရွှေဖြူ
+            မဆုမြတ်နိုး
           </h3>
           <p className="text-xs sm:text-sm text-neutral-600 font-medium">
-            Bachelor of Economics (Statistics)
-          </p>
-          <p className="text-xs sm:text-sm text-neutral-600">
-            Assistant HR Manager (Hillman Land Co., Ltd.)
+            B.Com. (Hons)
           </p>
         </div>
 
@@ -74,7 +89,7 @@ export default function InvitationCard() {
           <div className="flex items-center justify-center gap-2">
             <span className="text-lg">📅</span>
             <span className="font-bold tracking-wider text-base sm:text-lg">
-              28. NOVEMBER. 2026
+              {weddingDate}
             </span>
           </div>
           <div className="flex items-center justify-center gap-2">
@@ -95,7 +110,6 @@ export default function InvitationCard() {
             </p>
           </div>
         </div>
-
       </div>
     </section>
   );

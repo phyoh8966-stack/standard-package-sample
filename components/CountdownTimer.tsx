@@ -5,8 +5,10 @@ import { motion } from "framer-motion";
 
 type CountdownParts = { days: number; hours: number; minutes: number; seconds: number };
 
-function getTimeLeft(target: string): CountdownParts {
-  const difference = Math.max(0, new Date(target).getTime() - Date.now());
+const HUNDRED_DAYS_MS = 100 * 86_400_000;
+
+function getTimeLeft(endTime: number): CountdownParts {
+  const difference = Math.max(0, endTime - Date.now());
   return {
     days: Math.floor(difference / 86_400_000),
     hours: Math.floor((difference / 3_600_000) % 24),
@@ -15,18 +17,19 @@ function getTimeLeft(target: string): CountdownParts {
   };
 }
 
-export default function CountdownTimer({ date }: { date: string }) {
+export default function CountdownTimer({ date }: { date?: string }) {
   const [timeLeft, setTimeLeft] = useState<CountdownParts | null>(null);
 
   useEffect(() => {
-    const update = () => setTimeLeft(getTimeLeft(date));
+    const targetTime = Date.now() + HUNDRED_DAYS_MS;
+    const update = () => setTimeLeft(getTimeLeft(targetTime));
     update();
     const interval = window.setInterval(update, 1000);
     return () => window.clearInterval(interval);
   }, [date]);
 
   const units: { label: string; value: number }[] = [
-    { label: "Days", value: timeLeft?.days ?? 0 },
+    { label: "Days", value: timeLeft?.days ?? 100 },
     { label: "Hours", value: timeLeft?.hours ?? 0 },
     { label: "Minutes", value: timeLeft?.minutes ?? 0 },
     { label: "Seconds", value: timeLeft?.seconds ?? 0 },

@@ -73,7 +73,7 @@ function celebrate() {
           transition={{ duration: 0.9 }}
           className="section-kicker text-[#E8D8B6]"
         >
-          Together with our families
+          A CELEBRATION OF LOVE & FOREVER
         </motion.p>
         <motion.h1
           initial={{ opacity: 0, y: 20 }}
@@ -100,7 +100,7 @@ function celebrate() {
         <div className="my-5 h-px w-12 bg-[#D4AF37]/70 sm:my-8" />
 
         <p className="mb-3 text-[10px] uppercase tracking-[0.24em] text-white/70 sm:mb-5">
-          Saturday · 28 November · 2026 · 2:00 PM - 4:00 PM
+          SAVE THE DATE
         </p>
 
         <CountdownTimer date={weddingDate} />

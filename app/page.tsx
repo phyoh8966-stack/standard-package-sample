@@ -46,7 +46,7 @@ export default function WeddingPage() {
             {/* အောက်ဆုံး Footer - Design By Suprise & Phone */}
             <footer className="mt-12 py-10 text-center border-t border-stone-200/60">
               <p className="font-serif italic text-sm tracking-widest text-stone-500">
-                Design By <span className="font-semibold text-stone-800 not-italic">Suprise</span>
+                Design By <span className="font-semibold text-stone-800 not-italic">Surprise</span>
               </p>
 
               {/* Design By Suprise အောက်ရှိ ဖုန်းနံပါတ် */}

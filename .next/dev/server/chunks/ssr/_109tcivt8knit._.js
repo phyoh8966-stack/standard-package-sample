@@ -13,7 +13,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist
 ;
 const metadata = {
     metadataBase: new URL("https://standard-package.vercel.app"),
-    title: "Stand-Package",
+    title: "Standard Package",
     description: "We invite you to celebrate our wedding with us!",
     openGraph: {
         title: "Phyo & Eaint - Wedding Invitation",

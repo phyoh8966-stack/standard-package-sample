@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://standard-package.vercel.app"),
-  title: "Stand-Package",
+  title: "Standard Package",
   description: "We invite you to celebrate our wedding with us!",
   openGraph: {
     title: "Phyo & Eaint - Wedding Invitation",

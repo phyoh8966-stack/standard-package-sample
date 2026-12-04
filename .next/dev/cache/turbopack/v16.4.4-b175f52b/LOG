@@ -415,3 +415,9 @@ FAM | META SEQ | SST SEQ         | RANGE
   3 | 00000227 | 00000213 00000220 OBSOLETE SST
     |          | 00000213 00000220 SST DELETED
     |          | 00000214 00000223 META DELETED
+Time 2026-12-04T16:56:03.1202422Z
+Commit 00000234 815 keys in 6ms 307µs 100ns
+FAM | META SEQ | SST SEQ         | RANGE
+  0 | 00000232 | 00000231 SST    |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb (0 MiB, fresh, 38 bytes, 1 entries, 0 tombstones)
+  1 | 00000233 | 00000230 SST    | [==================================================================================================] | 005d1b19a1b83792-ffb7a032c1bd8488 (0 MiB, fresh, 655810 bytes, 808 entries, 0 tombstones)
+  2 | 00000234 | 00000229 SST    |    [=================================================================================]               | 090ba600c3820fc2-db02334e96d65708 (0 MiB, fresh, 16612 bytes, 6 entries, 0 tombstones)

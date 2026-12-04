@@ -4,13 +4,14 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Hero from "@/components/Hero";
 import Venue from "@/components/Venue";
+import DressCode from "@/components/DressCode";
+import WeddingGift from "@/components/WeddingGift";
 import Gallery from "@/components/Gallery";
 import MusicPlayer from "@/components/MusicPlayer";
 import InvitationCard from "@/components/InvitationCard";
 import LoveNote from "@/components/LoveNote";
 import RSVP from "@/components/RSVP";
 import { Phone } from "lucide-react";
-import DressCode from "@/components/DressCode";
 
 export default function WeddingPage() {
   const [isOpen, setIsOpen] = useState(false);
@@ -35,8 +36,9 @@ export default function WeddingPage() {
             transition={{ duration: 0.8, ease: "easeOut" }}
           >
             <InvitationCard />
-            <DressCode />
             <Venue />
+            <DressCode />
+            <WeddingGift />
             <Gallery />
             <RSVP />
             <LoveNote />

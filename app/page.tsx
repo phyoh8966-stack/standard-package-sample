@@ -8,6 +8,7 @@ import Gallery from "@/components/Gallery";
 import MusicPlayer from "@/components/MusicPlayer";
 import InvitationCard from "@/components/InvitationCard";
 import LoveNote from "@/components/LoveNote";
+import RSVP from "@/components/RSVP";
 import { Phone } from "lucide-react";
 import DressCode from "@/components/DressCode";
 
@@ -37,6 +38,7 @@ export default function WeddingPage() {
             <Venue />
             <DressCode />
             <Gallery />
+            <RSVP />
             <LoveNote />
 
             {/* အောက်ဆုံး Footer - Design By Suprise & Phone */}

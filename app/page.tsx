@@ -35,8 +35,8 @@ export default function WeddingPage() {
             transition={{ duration: 0.8, ease: "easeOut" }}
           >
             <InvitationCard />
-            <Venue />
             <DressCode />
+            <Venue />
             <Gallery />
             <RSVP />
             <LoveNote />
